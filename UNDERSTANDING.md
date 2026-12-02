@@ -1,21 +1,15 @@
 # Understanding the Assessment
 
-## Goal
-Build a reproducible document-processing pipeline for the 20 provided Persian documents.
+## What the files contain
+The 20 Persian documents include corporate notices, board appointments, financial disclosures, shareholder information and an HTML-based financial report stored as XLS. Formats include TXT, PDF, DOCX and HTML.
 
-## Extraction
-Read each document using an appropriate parser, preserving its original values, spelling, and structure. Generate a separate raw JSON file for each source document, including provenance such as filename and source position.
+## What I will extract
+I will extract organisations, people, dates, amounts and explicit relationships. Each raw value will retain its original spelling, type, source filename and position. A separate SQLite layer will provide deduplicated entities and traceable relations.
 
-## Data Model
-Store normalized entities and relations in SQLite:
-- Organisations
-- People
-- Relations between people and organisations
+## What I will leave aside
+I will not infer missing identifiers, uncertain relationships or incomplete financial amounts. I will not merge entities based only on similar names. Unrelated or unprocessable content will be documented rather than guessed.
 
-Keep raw extraction separate from the normalized database. Preserve alternative spellings and avoid merging entities without reliable identifiers or evidence.
-
-## Reliability
-Support repeatable execution without duplicate database records. Record extraction limitations and manually verified errors in CHECK.md.
-
-## Validation
-Review extracted data against the original documents, document technical decisions, and test the required cross-organisation query.
+## Questions before starting
+1. Should financial amounts be normalized to a common unit, or should only their original values and units be stored?
+2. How should organisations with conflicting names but identical national IDs be handled?
+3. Should relationships based on shareholder representation and board membership be modelled as separate relation types?
