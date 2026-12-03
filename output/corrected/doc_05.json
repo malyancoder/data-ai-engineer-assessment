@@ -1,0 +1,89 @@
+{
+  "document": "doc_05.txt",
+  "extractions": [
+    {
+      "value": "شرکت  نیرو گستران پارمیدا",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_05.txt",
+        "source_position": {
+          "start": 13,
+          "end": 38,
+          "national_id": "10380485509",
+          "relation": "main"
+        }
+      }
+    },
+    {
+      "value": "شركت سهامي خاص نيرو گستران پارميدا",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_05.txt",
+        "source_position": {
+          "start": 111,
+          "end": 145,
+          "national_id": "10380485509",
+          "relation": "identified"
+        }
+      }
+    },
+    {
+      "value": "آقاي علي رمضاني خوزستاني",
+      "type": "person",
+      "provenance": {
+        "source_document": "doc_05.txt",
+        "source_position": {
+          "start": 237,
+          "end": 286,
+          "national_code": "0064478319"
+        }
+      }
+    },
+    {
+      "value": "حامد مهذب رحيم زاده",
+      "type": "person",
+      "provenance": {
+        "source_document": "doc_05.txt",
+        "source_position": {
+          "start": 307,
+          "end": 375,
+          "national_code": "0937902748"
+        }
+      }
+    },
+    {
+      "value": "آقاي عليرضا سرخوش",
+      "type": "person",
+      "provenance": {
+        "source_document": "doc_05.txt",
+        "source_position": {
+          "start": 396,
+          "end": 447,
+          "national_code": "0942010744"
+        }
+      }
+    },
+    {
+      "value": "20/10/1401",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_05.txt",
+        "source_position": {
+          "start": 227,
+          "end": 237
+        }
+      }
+    },
+    {
+      "value": "1401/12/10",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_05.txt",
+        "source_position": {
+          "start": 705,
+          "end": 715
+        }
+      }
+    }
+  ]
+}

@@ -94,3 +94,14 @@
 - Relationship extraction currently supports explicit representation patterns only.
 - Some PDF tables require human verification.
 - CHECK.md records the known coverage gaps and manual review observations.
+
+## 2026-12-03 — Human-reviewed correction workflow
+
+- Added a separate correction workflow for reviewed extraction errors.
+- Kept original raw JSON files unchanged.
+- Stored correction instructions separately in the corrections directory.
+- Generated corrected JSON files in output/corrected/.
+- Rebuilt the SQLite database using corrected extraction results.
+- Added automated tests for correction application and raw-data preservation.
+- All 3 correction tests passed.
+- Verified the corrected organisation national ID for Tose'e Eghtesadi Aryan.

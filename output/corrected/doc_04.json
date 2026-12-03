@@ -1,0 +1,38 @@
+{
+  "document": "doc_04.pdf",
+  "extractions": [
+    {
+      "value": "1406/02/31",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_04.pdf",
+        "source_position": {
+          "start": 671,
+          "end": 681
+        }
+      }
+    },
+    {
+      "value": "1405/08/24",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_04.pdf",
+        "source_position": {
+          "start": 958,
+          "end": 968
+        }
+      }
+    },
+    {
+      "value": "1405/08/18",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_04.pdf",
+        "source_position": {
+          "start": 1103,
+          "end": 1113
+        }
+      }
+    }
+  ]
+}

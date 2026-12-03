@@ -1,0 +1,88 @@
+{
+  "document": "doc_07.txt",
+  "extractions": [
+    {
+      "value": "شرکت كارگزاری بورس آثل",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_07.txt",
+        "source_position": {
+          "start": 13,
+          "end": 35,
+          "national_id": "10101548510",
+          "relation": "main"
+        }
+      }
+    },
+    {
+      "value": "موسسه حسابرسي آرمان راه برد",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_07.txt",
+        "source_position": {
+          "start": 373,
+          "end": 400,
+          "national_id": "10100643383",
+          "relation": "identified"
+        }
+      }
+    },
+    {
+      "value": "موسسه حسابرسي و خدمات مديريت آرمان نوين رسيدگي",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_07.txt",
+        "source_position": {
+          "start": 448,
+          "end": 494,
+          "national_id": "10103013428",
+          "relation": "identified"
+        }
+      }
+    },
+    {
+      "value": "23/10/1394",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_07.txt",
+        "source_position": {
+          "start": 144,
+          "end": 154
+        }
+      }
+    },
+    {
+      "value": "25/11/94",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_07.txt",
+        "source_position": {
+          "start": 182,
+          "end": 190
+        }
+      }
+    },
+    {
+      "value": "31/6/94",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_07.txt",
+        "source_position": {
+          "start": 350,
+          "end": 357
+        }
+      }
+    },
+    {
+      "value": "1395/02/04",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_07.txt",
+        "source_position": {
+          "start": 683,
+          "end": 693
+        }
+      }
+    }
+  ]
+}

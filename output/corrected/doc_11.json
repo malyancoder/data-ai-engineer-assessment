@@ -1,0 +1,88 @@
+{
+  "document": "doc_11.txt",
+  "extractions": [
+    {
+      "value": "شرکت  سرمایه گذاری آتیه اندیشان مس",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_11.txt",
+        "source_position": {
+          "start": 13,
+          "end": 47,
+          "national_id": "10102835234",
+          "relation": "main"
+        }
+      }
+    },
+    {
+      "value": "شركت سرمايه گذاري آتيه انديشان مس",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_11.txt",
+        "source_position": {
+          "start": 121,
+          "end": 154,
+          "national_id": "10102835234",
+          "relation": "main"
+        }
+      }
+    },
+    {
+      "value": "27/11/1399",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_11.txt",
+        "source_position": {
+          "start": 260,
+          "end": 270
+        }
+      }
+    },
+    {
+      "value": "5/12/99",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_11.txt",
+        "source_position": {
+          "start": 300,
+          "end": 307
+        }
+      }
+    },
+    {
+      "value": "1400/01/19",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_11.txt",
+        "source_position": {
+          "start": 672,
+          "end": 682
+        }
+      }
+    },
+    {
+      "value": "3000 ميليارد ريال",
+      "type": "amount",
+      "provenance": {
+        "source_document": "doc_11.txt",
+        "source_position": {
+          "start": 378,
+          "end": 395,
+          "unit": "میلیارد ریال"
+        }
+      }
+    },
+    {
+      "value": "4000 ميليارد ريال",
+      "type": "amount",
+      "provenance": {
+        "source_document": "doc_11.txt",
+        "source_position": {
+          "start": 404,
+          "end": 421,
+          "unit": "میلیارد ریال"
+        }
+      }
+    }
+  ]
+}

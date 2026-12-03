@@ -1,0 +1,48 @@
+{
+  "document": "doc_08.pdf",
+  "corrections": [
+    {
+      "operation": "replace",
+      "type": "organisation",
+      "field": "national_id",
+      "old_value": "۱۰۳۲۰۵۰61۷۹",
+      "new_value": "10320504669",
+      "reason": "Human verification against the high-resolution PDF"
+    },
+    {
+      "operation": "replace",
+      "type": "date",
+      "field": "value",
+      "old_value": "۱6۰۰/۰۱/۲۹",
+
+      "new_value": "1400/01/29",
+      "source_field": "issue_date",
+      "reason": "Human verification of the issue date"
+    },
+    {
+      "operation": "replace",
+      "type": "date",
+      "field": "value",
+      "old_value": "۱2۰۰/۰۳/۰6",
+      "new_value": "1400/02/04",
+      "source_field": "print_date",      
+      "reason": "Human verification of the print date"
+    },
+    {
+      "operation": "add",
+      "type": "date",
+      "field": "value",
+      "new_value": "1399/12/23",
+      "source_field": "document_receipt_date",
+      "reason": "Human verification of the receipt date from the high-resolution PDF"
+    },
+    {
+      "operation": "add",
+      "type": "date",
+      "field": "value",
+      "new_value": "1400/02/04",
+      "source_field": "office_registration_date",
+      "reason": "Human verification of the office registration date from the high-resolution PDF"
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "document": "doc_08.pdf",
+  "extractions": [
+    {
+      "value": "شرکت توسعه اقتصادی آرین",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_08.pdf",
+        "source_position": {
+          "start": 366,
+          "end": 389,
+          "national_id": "10320504669",
+          "relation": "main"
+        }
+      },
+      "correction": {
+        "reason": "Human verification against the high-resolution PDF",
+        "method": "human_review"
+      }
+    },
+    {
+      "value": "۱۳۹۹/۱۳/۲۴",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_08.pdf",
+        "source_position": {
+          "start": 124,
+          "end": 134
+        }
+      }
+    },
+    {
+      "value": "۱۳/۲۴-۱۱",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_08.pdf",
+        "source_position": {
+          "start": 129,
+          "end": 137
+        }
+      }
+    },
+    {
+      "value": "1400/01/29",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_08.pdf",
+        "source_position": {
+          "start": 197,
+          "end": 207,
+          "source_field": "issue_date"
+        }
+      },
+      "correction": {
+        "reason": "Human verification of the issue date",
+        "method": "human_review"
+      }
+    },
+    {
+      "value": "۰۱/۲۹-۱۱",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_08.pdf",
+        "source_position": {
+          "start": 202,
+          "end": 210
+        }
+      }
+    },
+    {
+      "value": "۱2۰۰/۰۳/۰",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_08.pdf",
+        "source_position": {
+          "start": 266,
+          "end": 275
+        }
+      }
+    },
+    {
+      "value": "۰۳/۰-۱۲",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_08.pdf",
+        "source_position": {
+          "start": 271,
+          "end": 278
+        }
+      }
+    },
+    {
+      "value": "1400/02/04",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_08.pdf",
+        "source_position": {
+          "start": 293,
+          "end": 303,
+          "source_field": "print_date"
+        }
+      },
+      "correction": {
+        "reason": "Human verification of the print date",
+        "method": "human_review"
+      }
+    },
+    {
+      "value": "۰۳/۰6-۱۲",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_08.pdf",
+        "source_position": {
+          "start": 298,
+          "end": 306
+        }
+      }
+    },
+    {
+      "value": "۱۳۹۹/۱۲/۱۷",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_08.pdf",
+        "source_position": {
+          "start": 480,
+          "end": 490
+        }
+      }
+    },
+    {
+      "value": "۱۳۹۹/۳/۲۰",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_08.pdf",
+        "source_position": {
+          "start": 526,
+          "end": 535
+        }
+      }
+    },
+    {
+      "value": "۱۳۹۹/۱۲/۹",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_08.pdf",
+        "source_position": {
+          "start": 857,
+          "end": 866
+        }
+      }
+    },
+    {
+      "value": "۱6۰۰۰۰۰۰۰۰۰۰۰ ریال",
+      "type": "amount",
+      "provenance": {
+        "source_document": "doc_08.pdf",
+        "source_position": {
+          "start": 623,
+          "end": 641,
+          "unit": "ریال"
+        }
+      }
+    },
+    {
+      "value": "۲۳۸۰۰۰۰۰۰۰۰۰۰ ریال",
+      "type": "amount",
+      "provenance": {
+        "source_document": "doc_08.pdf",
+        "source_position": {
+          "start": 650,
+          "end": 668,
+          "unit": "ریال"
+        }
+      }
+    },
+    {
+      "value": "۲۳۸۰۰۰۰۰۰۰\nسهم",
+      "type": "amount",
+      "provenance": {
+        "source_document": "doc_08.pdf",
+        "source_position": {
+          "start": 678,
+          "end": 692,
+          "unit": "سهم"
+        }
+      }
+    },
+    {
+      "value": "۳۰۳۳۷۰۲۹۲۹۰\nریال",
+      "type": "amount",
+      "provenance": {
+        "source_document": "doc_08.pdf",
+        "source_position": {
+          "start": 809,
+          "end": 825,
+          "unit": "ریال"
+        }
+      }
+    },
+    {
+      "value": "1399/12/23",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_08.pdf",
+        "source_position": {
+          "source_field": "document_receipt_date"
+        }
+      },
+      "correction": {
+        "reason": "Human verification of the receipt date from the high-resolution PDF",
+        "method": "human_review"
+      }
+    },
+    {
+      "value": "1400/02/04",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_08.pdf",
+        "source_position": {
+          "source_field": "office_registration_date"
+        }
+      },
+      "correction": {
+        "reason": "Human verification of the office registration date from the high-resolution PDF",
+        "method": "human_review"
+      }
+    }
+  ]
+}

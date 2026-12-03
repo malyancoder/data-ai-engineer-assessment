@@ -1,0 +1,64 @@
+{
+  "document": "doc_10.txt",
+  "extractions": [
+    {
+      "value": "شركت كارگزاري بورس اثل",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_10.txt",
+        "source_position": {
+          "start": 13,
+          "end": 35,
+          "national_id": "10101548510",
+          "relation": "main"
+        }
+      }
+    },
+    {
+      "value": "موسسه حسابرسي هشيار مميز",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_10.txt",
+        "source_position": {
+          "start": 232,
+          "end": 256,
+          "national_id": "10100439645",
+          "relation": "identified"
+        }
+      }
+    },
+    {
+      "value": "28/10/92",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_10.txt",
+        "source_position": {
+          "start": 138,
+          "end": 146
+        }
+      }
+    },
+    {
+      "value": "31/6/92",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_10.txt",
+        "source_position": {
+          "start": 214,
+          "end": 221
+        }
+      }
+    },
+    {
+      "value": "1393/04/31",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_10.txt",
+        "source_position": {
+          "start": 544,
+          "end": 554
+        }
+      }
+    }
+  ]
+}

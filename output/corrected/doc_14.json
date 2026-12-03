@@ -1,0 +1,27 @@
+{
+  "document": "doc_14.pdf",
+  "extractions": [
+    {
+      "value": "1401/02/21",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_14.pdf",
+        "source_position": {
+          "start": 594,
+          "end": 604
+        }
+      }
+    },
+    {
+      "value": "1402/11/14",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_14.pdf",
+        "source_position": {
+          "start": 633,
+          "end": 643
+        }
+      }
+    }
+  ]
+}
