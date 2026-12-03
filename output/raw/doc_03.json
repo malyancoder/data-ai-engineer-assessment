@@ -1,0 +1,181 @@
+{
+  "document": "doc_03.xls",
+  "extractions": [
+    {
+      "value": "۱۴۰۵/۰۶/۳۱",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_03.xls",
+        "source_position": {
+          "start": 2448,
+          "end": 2458
+        }
+      }
+    },
+    {
+      "value": "۱۴۰۴/۰۶/۳۱",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_03.xls",
+        "source_position": {
+          "start": 2481,
+          "end": 2491
+        }
+      }
+    },
+    {
+      "value": "۱۴۰۴/۱۲/۲۹",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_03.xls",
+        "source_position": {
+          "start": 2533,
+          "end": 2543
+        }
+      }
+    },
+    {
+      "value": "۱۴۰۵/۰۶/۳۱",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_03.xls",
+        "source_position": {
+          "start": 5250,
+          "end": 5260
+        }
+      }
+    },
+    {
+      "value": "۱۴۰۴/۰۶/۳۱",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_03.xls",
+        "source_position": {
+          "start": 5344,
+          "end": 5354
+        }
+      }
+    },
+    {
+      "value": "۱۴۰۴/۱۲/۲۹",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_03.xls",
+        "source_position": {
+          "start": 5438,
+          "end": 5448
+        }
+      }
+    },
+    {
+      "value": "۱۴۰۵/۰۶/۳۱",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_03.xls",
+        "source_position": {
+          "start": 5516,
+          "end": 5526
+        }
+      }
+    },
+    {
+      "value": "۱۴۰۴/۰۶/۳۱",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_03.xls",
+        "source_position": {
+          "start": 5549,
+          "end": 5559
+        }
+      }
+    },
+    {
+      "value": "۱۴۰۴/۱۲/۲۹",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_03.xls",
+        "source_position": {
+          "start": 5601,
+          "end": 5611
+        }
+      }
+    },
+    {
+      "value": "۱۴۰۵/۰۶/۳۱",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_03.xls",
+        "source_position": {
+          "start": 7687,
+          "end": 7697
+        }
+      }
+    },
+    {
+      "value": "۱۴۰۴/۰۶/۳۱",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_03.xls",
+        "source_position": {
+          "start": 7781,
+          "end": 7791
+        }
+      }
+    },
+    {
+      "value": "۱۴۰۴/۱۲/۲۹",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_03.xls",
+        "source_position": {
+          "start": 7875,
+          "end": 7885
+        }
+      }
+    },
+    {
+      "value": "۱۴۰۵/۱۲/۲۹",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_03.xls",
+        "source_position": {
+          "start": 10046,
+          "end": 10056
+        }
+      }
+    },
+    {
+      "value": "۱۴۰۴/۱۲/۲۹",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_03.xls",
+        "source_position": {
+          "start": 10061,
+          "end": 10071
+        }
+      }
+    },
+    {
+      "value": "۱۴۰۵/۰۶/۳۱",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_03.xls",
+        "source_position": {
+          "start": 10601,
+          "end": 10611
+        }
+      }
+    },
+    {
+      "value": "۱۴۰۵/۰۶/۳۱",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_03.xls",
+        "source_position": {
+          "start": 10677,
+          "end": 10687
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "document": "doc_02.txt",
+  "extractions": [
+    {
+      "value": "شرکت  کارگزاری توسعه معاملات کیان",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_02.txt",
+        "source_position": {
+          "start": 13,
+          "end": 46,
+          "national_id": "10101548510",
+          "relation": "main"
+        }
+      }
+    },
+    {
+      "value": "گروه مالي كيان (سهامي عام)",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_02.txt",
+        "source_position": {
+          "start": 477,
+          "end": 503,
+          "national_id": "14005764521",
+          "relation": "represented"
+        }
+      }
+    },
+    {
+      "value": "گروه مالي گسترش سرمايه كيان (سهامي خاص)",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_02.txt",
+        "source_position": {
+          "start": 608,
+          "end": 647,
+          "national_id": "14004547890",
+          "relation": "represented"
+        }
+      }
+    },
+    {
+      "value": "شركت سهامي خاص كارگزاري توسعه معاملات كيان",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_02.txt",
+        "source_position": {
+          "start": 120,
+          "end": 162,
+          "national_id": "10101548510",
+          "relation": "identified"
+        }
+      }
+    },
+    {
+      "value": "مونا حاجي علي اصغر",
+      "type": "person",
+      "provenance": {
+        "source_document": "doc_02.txt",
+        "source_position": {
+          "start": 344,
+          "end": 371,
+          "national_code": "0066421888"
+        }
+      }
+    },
+    {
+      "value": "محمد رضا دم ثنا",
+      "type": "person",
+      "provenance": {
+        "source_document": "doc_02.txt",
+        "source_position": {
+          "start": 392,
+          "end": 440,
+          "national_code": "0014330202"
+        }
+      }
+    },
+    {
+      "value": "آقاي امير وفايي",
+      "type": "person",
+      "provenance": {
+        "source_document": "doc_02.txt",
+        "source_position": {
+          "start": 528,
+          "end": 571,
+          "national_code": "0381928160"
+        }
+      }
+    },
+    {
+      "value": "31/01/1402",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_02.txt",
+        "source_position": {
+          "start": 245,
+          "end": 255
+        }
+      }
+    },
+    {
+      "value": "09/02/1402",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_02.txt",
+        "source_position": {
+          "start": 285,
+          "end": 295
+        }
+      }
+    },
+    {
+      "value": "21/08/1403",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_02.txt",
+        "source_position": {
+          "start": 714,
+          "end": 724
+        }
+      }
+    },
+    {
+      "value": "1402/03/08",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_02.txt",
+        "source_position": {
+          "start": 1232,
+          "end": 1242
+        }
+      }
+    }
+  ]
+}

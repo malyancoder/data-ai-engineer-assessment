@@ -1,0 +1,88 @@
+{
+  "document": "doc_18.txt",
+  "extractions": [
+    {
+      "value": "شرکت  تأمین سرمایه کاردان",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_18.txt",
+        "source_position": {
+          "start": 13,
+          "end": 38,
+          "national_id": "14003835315",
+          "relation": "main"
+        }
+      }
+    },
+    {
+      "value": "مؤسسه حسابرسي بيات رايان",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_18.txt",
+        "source_position": {
+          "start": 340,
+          "end": 364,
+          "national_id": "10100168482",
+          "relation": "identified"
+        }
+      }
+    },
+    {
+      "value": "مؤسسه حسابرسي آزمون پرداز ايران مشهود",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_18.txt",
+        "source_position": {
+          "start": 410,
+          "end": 447,
+          "national_id": "10861687625",
+          "relation": "identified"
+        }
+      }
+    },
+    {
+      "value": "02/03/1398",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_18.txt",
+        "source_position": {
+          "start": 147,
+          "end": 157
+        }
+      }
+    },
+    {
+      "value": "16/04/98",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_18.txt",
+        "source_position": {
+          "start": 186,
+          "end": 194
+        }
+      }
+    },
+    {
+      "value": "29/12/1397",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_18.txt",
+        "source_position": {
+          "start": 293,
+          "end": 303
+        }
+      }
+    },
+    {
+      "value": "1399/01/06",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_18.txt",
+        "source_position": {
+          "start": 712,
+          "end": 722
+        }
+      }
+    }
+  ]
+}

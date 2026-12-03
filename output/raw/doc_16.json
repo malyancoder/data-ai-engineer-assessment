@@ -1,0 +1,16 @@
+{
+  "document": "doc_16.pdf",
+  "extractions": [
+    {
+      "value": "1403/05/13",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_16.pdf",
+        "source_position": {
+          "start": 390,
+          "end": 400
+        }
+      }
+    }
+  ]
+}

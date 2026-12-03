@@ -1,0 +1,251 @@
+{
+  "document": "doc_20.txt",
+  "extractions": [
+    {
+      "value": "شركت سرمايه‌گذاري آتيه انديشان مس",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_20.txt",
+        "source_position": {
+          "start": 13,
+          "end": 46,
+          "national_id": "10102835234",
+          "relation": "main"
+        }
+      }
+    },
+    {
+      "value": "مؤسسه صندوق بازنشستگي شركت ملي صنايع مس ايران",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_20.txt",
+        "source_position": {
+          "start": 354,
+          "end": 399,
+          "national_id": "10630025764",
+          "relation": "represented"
+        }
+      }
+    },
+    {
+      "value": "شركت خدمات بازرگاني يارانه مس",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_20.txt",
+        "source_position": {
+          "start": 498,
+          "end": 527,
+          "national_id": "10630111418",
+          "relation": "represented"
+        }
+      }
+    },
+    {
+      "value": "شركت خدمات بازرگاني معادن و فلزات غير آهني",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_20.txt",
+        "source_position": {
+          "start": 620,
+          "end": 662,
+          "national_id": "10101344606",
+          "relation": "represented"
+        }
+      }
+    },
+    {
+      "value": "شركت سرمايه گذاري مس سرچشمه",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_20.txt",
+        "source_position": {
+          "start": 753,
+          "end": 780,
+          "national_id": "10860513778",
+          "relation": "represented"
+        }
+      }
+    },
+    {
+      "value": "شركت خدمات فني و مهندسي صنايع و معادن كاني مس",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_20.txt",
+        "source_position": {
+          "start": 872,
+          "end": 917,
+          "national_id": "10630124147",
+          "relation": "represented"
+        }
+      }
+    },
+    {
+      "value": "آقاي محمد جواد شيخ",
+      "type": "person",
+      "provenance": {
+        "source_document": "doc_20.txt",
+        "source_position": {
+          "start": 279,
+          "end": 298,
+          "national_code": "0491299230"
+        }
+      }
+    },
+    {
+      "value": "آقاي آرمان اسدي",
+      "type": "person",
+      "provenance": {
+        "source_document": "doc_20.txt",
+        "source_position": {
+          "start": 421,
+          "end": 437,
+          "national_code": "2990637761"
+        }
+      }
+    },
+    {
+      "value": "آقاي محمود خا قاني",
+      "type": "person",
+      "provenance": {
+        "source_document": "doc_20.txt",
+        "source_position": {
+          "start": 549,
+          "end": 568,
+          "national_code": "4431448829"
+        }
+      }
+    },
+    {
+      "value": "آقاي فرهاد زماني",
+      "type": "person",
+      "provenance": {
+        "source_document": "doc_20.txt",
+        "source_position": {
+          "start": 684,
+          "end": 701,
+          "national_code": "4650360013"
+        }
+      }
+    },
+    {
+      "value": "آقاي منصور سلطاني",
+      "type": "person",
+      "provenance": {
+        "source_document": "doc_20.txt",
+        "source_position": {
+          "start": 802,
+          "end": 820,
+          "national_code": "0035385121"
+        }
+      }
+    },
+    {
+      "value": "5/09/1392",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_20.txt",
+        "source_position": {
+          "start": 133,
+          "end": 142
+        }
+      }
+    },
+    {
+      "value": "17/02/1393",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_20.txt",
+        "source_position": {
+          "start": 172,
+          "end": 182
+        }
+      }
+    },
+    {
+      "value": "1393/04/16",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_20.txt",
+        "source_position": {
+          "start": 1215,
+          "end": 1225
+        }
+      }
+    },
+    {
+      "value": "آقای محمد جواد شیخ کدملی 0491299230 به سمت رئیس هیات مدیره به نمایندگی از مؤسسه صندوق بازنشستگی شرکت ملی صنایع مس ایران شماره ملی",
+      "type": "relation",
+      "provenance": {
+        "source_document": "doc_20.txt",
+        "source_position": {
+          "start": 279,
+          "end": 409,
+          "person_code": "0491299230",
+          "organisation": "مؤسسه صندوق بازنشستگی شرکت ملی صنایع مس ایران",
+          "role": "رئیس هیات مدیره",
+          "relation_type": "represented_by"
+        }
+      }
+    },
+    {
+      "value": "آقای آرمان اسدی کدملی 2990637761 به سمت نایب رئیس و مدیرعامل به نمایندگی از شرکت خدمات بازرگانی یارانه مس شماره ملی",
+      "type": "relation",
+      "provenance": {
+        "source_document": "doc_20.txt",
+        "source_position": {
+          "start": 421,
+          "end": 537,
+          "person_code": "2990637761",
+          "organisation": "شرکت خدمات بازرگانی یارانه مس",
+          "role": "نایب رئیس و مدیرعامل",
+          "relation_type": "represented_by"
+        }
+      }
+    },
+    {
+      "value": "آقای محمود خا قانی کدملی 4431448829 به سمت عضو هیات مدیره به نمایندگی شرکت خدمات بازرگانی معادن و فلزات غیر آهنی شماره ملی",
+      "type": "relation",
+      "provenance": {
+        "source_document": "doc_20.txt",
+        "source_position": {
+          "start": 549,
+          "end": 672,
+          "person_code": "4431448829",
+          "organisation": "شرکت خدمات بازرگانی معادن و فلزات غیر آهنی",
+          "role": "عضو هیات مدیره",
+          "relation_type": "represented_by"
+        }
+      }
+    },
+    {
+      "value": "آقای فرهاد زمانی کدملی 4650360013 به سمت عضو هیات مدیره به نمایندگی شرکت سرمایه گذاری مس سرچشمه شماره ملی",
+      "type": "relation",
+      "provenance": {
+        "source_document": "doc_20.txt",
+        "source_position": {
+          "start": 684,
+          "end": 790,
+          "person_code": "4650360013",
+          "organisation": "شرکت سرمایه گذاری مس سرچشمه",
+          "role": "عضو هیات مدیره",
+          "relation_type": "represented_by"
+        }
+      }
+    },
+    {
+      "value": "آقای منصور سلطانی کدملی 0035385121 به سمت عضو هیات مدیره به نمایندگی شرکت خدمات فنی و مهندسی صنایع و معادن کانی مس شماره ملی",
+      "type": "relation",
+      "provenance": {
+        "source_document": "doc_20.txt",
+        "source_position": {
+          "start": 802,
+          "end": 927,
+          "person_code": "0035385121",
+          "organisation": "شرکت خدمات فنی و مهندسی صنایع و معادن کانی مس",
+          "role": "عضو هیات مدیره",
+          "relation_type": "represented_by"
+        }
+      }
+    }
+  ]
+}

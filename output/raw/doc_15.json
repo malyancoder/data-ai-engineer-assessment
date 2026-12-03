@@ -1,0 +1,82 @@
+{
+  "document": "doc_15.pdf",
+  "extractions": [
+    {
+      "value": "1400/12/29",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_15.pdf",
+        "source_position": {
+          "start": 522,
+          "end": 532
+        }
+      }
+    },
+    {
+      "value": "1400/09/10",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_15.pdf",
+        "source_position": {
+          "start": 761,
+          "end": 771
+        }
+      }
+    },
+    {
+      "value": "1400/09/21",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_15.pdf",
+        "source_position": {
+          "start": 848,
+          "end": 858
+        }
+      }
+    },
+    {
+      "value": "10/09/1400",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_15.pdf",
+        "source_position": {
+          "start": 5720,
+          "end": 5730
+        }
+      }
+    },
+    {
+      "value": "21/09/1400",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_15.pdf",
+        "source_position": {
+          "start": 6051,
+          "end": 6061
+        }
+      }
+    },
+    {
+      "value": "16/08/1400",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_15.pdf",
+        "source_position": {
+          "start": 7237,
+          "end": 7247
+        }
+      }
+    },
+    {
+      "value": "1400/12/29",
+      "type": "date",
+      "provenance": {
+        "source_document": "doc_15.pdf",
+        "source_position": {
+          "start": 8379,
+          "end": 8389
+        }
+      }
+    }
+  ]
+}
