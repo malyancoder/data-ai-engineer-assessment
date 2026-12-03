@@ -76,16 +76,32 @@ The figures in doc_17 were visually checked against the PDF.
 
 **Cause:** Persian/Arabic character variations, OCR spacing, and inconsistent number formatting.
 
-### Issue 3 — OCR and RTL table errors
+### Issue 3 — OCR errors in document identifiers and dates
 
-Scanned and table-heavy PDFs can produce incorrect reading order or characters.
+OCR produced incorrect characters in several fields of doc_08.pdf.
 
-Examples:
+Three concrete extraction errors were identified and corrected after human verification against the high-resolution PDF:
 
-- doc_08 required OCR. Some header dates and identifiers were unreliable, although the user visually checked the company identifier and financial figures.
-- doc_14 contains a complex right-to-left table. Its relevant rows were visually checked by the user, but automatic extraction remains incomplete.
+1. **Organisation national ID**
+   - Extracted: `۱۰۳۲۰۵۰61۷۹`
+   - Corrected: `10320504669`
 
-**Cause:** OCR quality, right-to-left text layout, and complex table structures.
+2. **Issue date**
+   - Extracted: `۱6۰۰/۰۱/۲۹`
+   - Corrected: `1400/01/29`
+
+3. **Print date**
+   - Extracted: `۱2۰۰/۰۳/۰6`
+   - Corrected: `1400/02/04`
+
+The original extracted values remain unchanged in `output/raw/doc_08.json`. The verified corrections are recorded separately in `corrections/doc_08.json`.
+
+**Cause:** OCR misrecognition of digits in scanned Persian documents.
+
+doc_14 also contains a complex right-to-left table. Its relevant rows were visually checked, but automatic extraction remains incomplete.
+
+
+
 
 ## 4. Important modelling decisions
 
