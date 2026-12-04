@@ -1,17 +1,11 @@
-# Project Demonstration Video – Download Instructions
+# Project Demonstration Video – Viewing Instructions
 
-The project demonstration video is available in this repository.
+Due to the large file size, GitHub does not support direct video preview for this file.
 
-**To download and watch the video, please follow these steps:**
+To watch the demonstration video, please follow these steps:
 
-1. Click the link below to open the video file on GitHub:
+1. Open the **video** folder in the repository.
+2. Click on **Assessment_Demo.mp4**.
+3. On the video page, click the **Raw** option located in the upper-right corner.
 
-   [Open Assessment_Demo.mp4](https://github.com/malyancoder/data-ai-engineer-assessment/blob/main/video/Assessment_Demo.mp4)
-
-2. On the opened GitHub page, click **Download raw file** (or **Raw**, if that is the option displayed).
-
-3. The video file will be downloaded to your computer.
-
-4. Open the downloaded `Assessment_Demo.mp4` file using any MP4-compatible video player.
-
-**Note:** GitHub may not preview the video directly in the browser because of its file size. Downloading the raw file allows you to watch it locally.
+The video will then be downloaded to your computer. Once the download is complete, open the MP4 file using a video player.
