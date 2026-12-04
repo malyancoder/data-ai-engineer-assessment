@@ -60,5 +60,5 @@ HAVING COUNT(DISTINCT r.organisation_id) > 1;
 
 
 ## Project Demonstration
+[Download the project demonstration video](video/Assessment_Demo.mp4)
 
-[Download the project demonstration video](video/assessment%20demo.mp4)
