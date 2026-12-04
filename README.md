@@ -59,10 +59,7 @@ GROUP BY p.id
 HAVING COUNT(DISTINCT r.organisation_id) > 1;
 
 
-## Project Demonstration
 
-<video src="https://github.com/malyancoder/data-ai-engineer-assessment/raw/refs/heads/main/video/Assessment_Demo.mp4" controls width="700">
-</video>
 
 
 
