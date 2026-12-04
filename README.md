@@ -57,3 +57,8 @@ JOIN relations r ON r.person_id = p.id
 JOIN organisations o ON o.id = r.organisation_id
 GROUP BY p.id
 HAVING COUNT(DISTINCT r.organisation_id) > 1;
+
+
+## Project Demonstration
+
+[Download the project demonstration video](video/assessment%20demo.mp4)
