@@ -60,5 +60,6 @@ HAVING COUNT(DISTINCT r.organisation_id) > 1;
 
 
 ## Project Demonstration
-[Download the project demonstration video](video/Assessment_Demo.mp4)
+[Download the project demonstration video](https://github.com/malyancoder/data-ai-engineer-assessment/raw/refs/heads/main/video/Assessment_Demo.mp4)
+
 
