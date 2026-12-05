@@ -105,3 +105,29 @@
 - Added automated tests for correction application and raw-data preservation.
 - All 3 correction tests passed.
 - Verified the corrected organisation national ID for Tose'e Eghtesadi Aryan.
+
+## 2026-12-05 — Extraction improvements and final validation
+
+- Improved Persian text normalization, including Arabic/Persian character variants, zero-width non-joiners, and bidirectional control characters.
+- Improved organisation extraction and explicit relationship-role detection.
+- Improved person extraction using explicit national codes and filtering of titles and organisation names.
+- Added automated organisation and person extractor tests.
+- Re-ran the complete pipeline on all 20 source documents.
+- Verified that raw extraction files remain separate from corrected output.
+- Final raw extraction totals:
+  - organisations: 44
+  - people: 20
+  - dates: 79
+  - amounts: 6
+  - relations: 10
+  - total extraction records: 159
+- Final SQLite row counts:
+  - documents: 20
+  - organisations: 22
+  - organisation_names: 30
+  - people: 19
+  - person_names: 20
+  - relations: 10
+- Ran the automated test suite: all 11 tests passed.
+- Ran `git diff --check` before committing the final changes.
+- Remaining limitations and document-level observations are recorded in CHECK.md.
