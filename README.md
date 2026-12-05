@@ -83,3 +83,14 @@ Example query: find people associated with more than one organisation.
 - Extraction is rule-based and designed for the provided Persian document corpus.
 - Raw extraction results are preserved separately from corrected results.
 - OCR-based extraction results may require manual review.
+
+## Project Demonstration Video – Viewing Instructions
+
+Due to the large file size, GitHub does not support direct video preview for this file.
+
+To watch the demonstration video:
+
+1. Open the `video` folder in the repository.
+2. Click on `Assessment_Demo.mp4`.
+3. On the video page, click the **Raw** option in the upper-right corner.
+4. The video will download to your computer. Open the MP4 file using a video player.
