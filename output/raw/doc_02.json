@@ -59,8 +59,8 @@
       "provenance": {
         "source_document": "doc_02.txt",
         "source_position": {
-          "start": 344,
-          "end": 371,
+          "start": 350,
+          "end": 368,
           "national_code": "0066421888"
         }
       }
@@ -71,20 +71,20 @@
       "provenance": {
         "source_document": "doc_02.txt",
         "source_position": {
-          "start": 392,
-          "end": 440,
+          "start": 422,
+          "end": 437,
           "national_code": "0014330202"
         }
       }
     },
     {
-      "value": "آقاي امير وفايي",
+      "value": "امير وفايي",
       "type": "person",
       "provenance": {
         "source_document": "doc_02.txt",
         "source_position": {
-          "start": 528,
-          "end": 571,
+          "start": 558,
+          "end": 568,
           "national_code": "0381928160"
         }
       }

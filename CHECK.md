@@ -15,12 +15,12 @@ All 20 documents were processed successfully by the pipeline.
 
 | Entity type | Extracted records |
 |---|---:|
-| Organisations | 29 |
-| People | 16 |
+| Organisations | 44 |
+| People | 20 |
 | Dates | 79 |
 | Amounts | 6 |
 | Relations | 10 |
-| **Total** | **140** |
+| **Total** | **159** |
 
 These are raw extraction counts, not counts of unique entities.
 
@@ -30,7 +30,7 @@ The current pipeline uses rule-based extraction. Successful document processing 
 
 | Document | Actual content | Pipeline result | Known limitations |
 |---|---|---:|---|
-| doc_01.docx | Bond issuance notice involving several companies, financial institutions, and underwriters. Contains an amount, rental income rate, and bond duration. | 0 | Organisation roles and financial amounts were not captured by the current extractors. |
+| doc_01.docx | Bond issuance notice involving several companies, financial institutions, and underwriters. Contains an amount, rental income rate, and bond duration. | 10 | Some organisation roles and financial amounts may still be missing. |
 | doc_02.txt | Corporate notice for Brokerage Development Transactions Kian. Contains company identity, board members, and represented organisations. | 11 | Some organisation names and role relationships require further validation. |
 | doc_03.xls | Financial statements containing balance sheet, income statement, cash flow, investments, and related-company tables. The file is HTML with an XLS extension. | 16 | Table structure is preserved by the parser, but financial values and multi-level headers are not yet fully interpreted. |
 | doc_04.pdf | Material disclosure by Taban Farda Petrochemical Group concerning dividend income adjustments and related companies. | 3 | Relationships mentioned in the narrative should not automatically be interpreted as formal roles. |
@@ -44,12 +44,12 @@ The current pipeline uses rule-based extraction. Successful document processing 
 | doc_12.pdf | Follow-up material disclosure related to doc_04. | 3 | The relationship with the earlier disclosure should be retained as a document reference, not merged into the original document. |
 | doc_13.pdf | Annual general meeting invitation for Brokerage Development Transactions Kian. | 4 | The document mainly contains meeting and company information; no individual person was identified. |
 | doc_14.pdf | Board-member representative changes and appointments for Sarmayeh Gozari Kardan. | 2 | The user visually checked the relevant table. Automatic extraction still has limited coverage of its people and relationships. |
-| doc_15.pdf | Extraordinary general meeting notice for Atieh-Andishan Mes Investment Company, including shareholders, representatives, and a proposed capital increase. | 7 | Shareholder percentages and meeting roles require structured extraction. Approval of a capital increase must not be confused with its final registration. |
+| doc_15.pdf | Extraordinary general meeting notice for Atieh-Andishan Mes Investment Company, including shareholders, representatives, and a proposed capital increase. | 11 | Shareholder percentages and meeting roles require structured extraction. Approval of a capital increase must not be confused with its final registration. |
 | doc_16.pdf | CEO appointment notice for Taban Farda Petrochemical Group. | 1 | One person was identified. The company's national ID is not present in this document. |
 | doc_17.pdf | Capital increase registration notice for Sarmayeh Gozari Kardan. | 3 | The user visually confirmed the previous, new, and increased capital figures. The cash contribution field is blank and must remain unknown, not zero. |
 | doc_18.txt | Corporate notice for Sarmayeh Gozari Kardan, including company identity and two audit institutions. | 7 | Organisation names and identifiers were extracted; role coverage should be checked against the original notice. |
 | doc_19.txt | Board-member appointments for Sarmayeh Gozari Kardan, including five people and their represented organisations. | 19 | Five explicit representation relationships were successfully extracted. |
-| doc_20.txt | Board-member appointments for Atieh-Andishan Mes Investment Company, including five people and their represented organisations. | 19 | Five explicit representation relationships were successfully extracted after adding support for this document's different text layout. |
+| doc_20.txt | Board-member appointments for Atieh-Andishan Mes Investment Company, including five people and their represented organisations. | 24 | Five explicit representation relationships were successfully extracted after adding support for this document's different text layout. |
 
 ## 3. Known extraction errors and limitations
 

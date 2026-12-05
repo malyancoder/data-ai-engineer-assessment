@@ -2,6 +2,54 @@
   "document": "doc_15.pdf",
   "extractions": [
     {
+      "value": "محمد اسفندیار",
+      "type": "person",
+      "provenance": {
+        "source_document": "doc_15.pdf",
+        "source_position": {
+          "start": 6211,
+          "end": 6224,
+          "national_code": "6599641504"
+        }
+      }
+    },
+    {
+      "value": "سلمان منظری توکلی",
+      "type": "person",
+      "provenance": {
+        "source_document": "doc_15.pdf",
+        "source_position": {
+          "start": 6346,
+          "end": 6363,
+          "national_code": "3131533102"
+        }
+      }
+    },
+    {
+      "value": "مهرداد رضایی زاده",
+      "type": "person",
+      "provenance": {
+        "source_document": "doc_15.pdf",
+        "source_position": {
+          "start": 6454,
+          "end": 6471,
+          "national_code": "3051148075"
+        }
+      }
+    },
+    {
+      "value": "عبداله شیرمحمدپور گرجانی",
+      "type": "person",
+      "provenance": {
+        "source_document": "doc_15.pdf",
+        "source_position": {
+          "start": 6578,
+          "end": 6602,
+          "national_code": "1461343135"
+        }
+      }
+    },
+    {
       "value": "1400/12/29",
       "type": "date",
       "provenance": {

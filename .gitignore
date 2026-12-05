@@ -3,3 +3,9 @@ __pycache__/
 *.pyc
 extracted_text/
 inspect_xls.py
+
+# Temporary backups
+*.bak
+README_before_final.md
+output_backup_before_date_fix/
+output/database/assessment_backup.db

@@ -1,17 +1,17 @@
 # Persian Corporate Document Extraction Pipeline
 
-A rule-based pipeline for extracting structured evidence from 20 Persian corporate documents in TXT, PDF, DOCX, and HTML-based XLS formats.
+A rule-based data extraction pipeline for 20 Persian corporate documents in TXT, PDF, DOCX, and XLS formats.
 
 ## Features
 
 - Parses TXT, PDF, DOCX, and XLS documents.
-- Uses Persian OCR for scanned PDFs.
+- Uses Persian OCR for scanned PDF documents.
 - Extracts organisations, people, dates, amounts, and explicit relationships.
-- Saves raw extractions separately for each source document.
-- Preserves source document names and provenance.
-- Applies human-reviewed corrections without modifying raw extraction files.
-- Loads deduplicated organisations, people, and relationships into SQLite.
-- Supports repeated execution.
+- Preserves source document names and evidence positions.
+- Stores raw extraction results separately for each document.
+- Applies human-reviewed corrections without modifying raw data.
+- Loads structured data into an SQLite database.
+- Supports repeated pipeline execution.
 
 ## Requirements
 
@@ -19,41 +19,67 @@ A rule-based pipeline for extracting structured evidence from 20 Persian corpora
 - Poppler utilities
 - Tesseract OCR with Persian language data
 
-### Install system dependencies on Ubuntu
+## Installation
 
-```bash
-sudo apt update
-sudo apt install poppler-utils tesseract-ocr tesseract-ocr-fas
+Install system dependencies on Ubuntu:
 
+`sudo apt update`
 
-##Set up Python environment
+`sudo apt install poppler-utils tesseract-ocr tesseract-ocr-fas`
 
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
+Create and activate a virtual environment:
 
+`python3 -m venv .venv`
 
-##Run the pipeline
+`source .venv/bin/activate`
 
-python run.py corpus
+Install Python dependencies:
 
+`pip install -r requirements.txt`
 
-##Run tests
+## Run the Pipeline
 
-python -m unittest discover -v
+`python run.py corpus`
 
+## Run Tests
 
+`python -m unittest discover -s tests -v`
 
-##Database
-#Example query to find people associated with more than one organisation
+## Output Structure
 
-SELECT
-    p.canonical_name,
-    p.national_code,
-    COUNT(DISTINCT r.organisation_id) AS organisation_count,
-    GROUP_CONCAT(DISTINCT o.canonical_name) AS organisations
-FROM people p
-JOIN relations r ON r.person_id = p.id
-JOIN organisations o ON o.id = r.organisation_id
-GROUP BY p.id
-HAVING COUNT(DISTINCT r.organisation_id) > 1;
+- `corpus/`: Original source documents.
+- `output/raw/`: Original extraction results.
+- `output/corrected/`: Results after applying human-reviewed corrections.
+- `output/database/assessment.db`: SQLite database.
+- `corrections/`: Human-reviewed correction instructions.
+- `tests/`: Automated tests.
+
+## Database
+
+The SQLite database contains these tables:
+
+- `documents`
+- `organisations`
+- `organisation_names`
+- `people`
+- `person_names`
+- `relations`
+
+Example query: find people associated with more than one organisation.
+
+    SELECT
+        p.canonical_name,
+        p.national_code,
+        COUNT(DISTINCT r.organisation_id) AS organisation_count,
+        GROUP_CONCAT(DISTINCT o.canonical_name) AS organisations
+    FROM people p
+    JOIN relations r ON r.person_id = p.id
+    JOIN organisations o ON o.id = r.organisation_id
+    GROUP BY p.id
+    HAVING COUNT(DISTINCT r.organisation_id) > 1;
+
+## Notes
+
+- Extraction is rule-based and designed for the provided Persian document corpus.
+- Raw extraction results are preserved separately from corrected results.
+- OCR-based extraction results may require manual review.

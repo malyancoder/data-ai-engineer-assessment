@@ -33,8 +33,8 @@
       "provenance": {
         "source_document": "doc_05.txt",
         "source_position": {
-          "start": 237,
-          "end": 286,
+          "start": 259,
+          "end": 283,
           "national_code": "0064478319"
         }
       }
@@ -45,20 +45,20 @@
       "provenance": {
         "source_document": "doc_05.txt",
         "source_position": {
-          "start": 307,
-          "end": 375,
+          "start": 353,
+          "end": 372,
           "national_code": "0937902748"
         }
       }
     },
     {
-      "value": "آقاي عليرضا سرخوش",
+      "value": "عليرضا سرخوش",
       "type": "person",
       "provenance": {
         "source_document": "doc_05.txt",
         "source_position": {
-          "start": 396,
-          "end": 447,
+          "start": 432,
+          "end": 444,
           "national_code": "0942010744"
         }
       }

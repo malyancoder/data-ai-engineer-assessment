@@ -80,60 +80,125 @@
       }
     },
     {
-      "value": "آقاي محمد جواد شيخ",
+      "value": "شركت ملي صنايع مس ايران",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_20.txt",
+        "source_position": {
+          "start": 376,
+          "end": 399,
+          "national_id": "10630025764",
+          "relation": "identified"
+        }
+      }
+    },
+    {
+      "value": "شركت خدمات بازرگاني يارانه مس",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_20.txt",
+        "source_position": {
+          "start": 498,
+          "end": 527,
+          "national_id": "10630111418",
+          "relation": "identified"
+        }
+      }
+    },
+    {
+      "value": "شركت خدمات بازرگاني معادن و فلزات غير آهني",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_20.txt",
+        "source_position": {
+          "start": 620,
+          "end": 662,
+          "national_id": "10101344606",
+          "relation": "identified"
+        }
+      }
+    },
+    {
+      "value": "شركت سرمايه گذاري مس سرچشمه",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_20.txt",
+        "source_position": {
+          "start": 753,
+          "end": 780,
+          "national_id": "10860513778",
+          "relation": "identified"
+        }
+      }
+    },
+    {
+      "value": "شركت خدمات فني و مهندسي صنايع و معادن كاني مس",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_20.txt",
+        "source_position": {
+          "start": 872,
+          "end": 917,
+          "national_id": "10630124147",
+          "relation": "identified"
+        }
+      }
+    },
+    {
+      "value": "محمد جواد شيخ",
       "type": "person",
       "provenance": {
         "source_document": "doc_20.txt",
         "source_position": {
-          "start": 279,
+          "start": 285,
           "end": 298,
           "national_code": "0491299230"
         }
       }
     },
     {
-      "value": "آقاي آرمان اسدي",
+      "value": "آرمان اسدي",
       "type": "person",
       "provenance": {
         "source_document": "doc_20.txt",
         "source_position": {
-          "start": 421,
+          "start": 427,
           "end": 437,
           "national_code": "2990637761"
         }
       }
     },
     {
-      "value": "آقاي محمود خا قاني",
+      "value": "محمود خا قاني",
       "type": "person",
       "provenance": {
         "source_document": "doc_20.txt",
         "source_position": {
-          "start": 549,
+          "start": 555,
           "end": 568,
           "national_code": "4431448829"
         }
       }
     },
     {
-      "value": "آقاي فرهاد زماني",
+      "value": "فرهاد زماني",
       "type": "person",
       "provenance": {
         "source_document": "doc_20.txt",
         "source_position": {
-          "start": 684,
+          "start": 690,
           "end": 701,
           "national_code": "4650360013"
         }
       }
     },
     {
-      "value": "آقاي منصور سلطاني",
+      "value": "منصور سلطاني",
       "type": "person",
       "provenance": {
         "source_document": "doc_20.txt",
         "source_position": {
-          "start": 802,
+          "start": 808,
           "end": 820,
           "national_code": "0035385121"
         }

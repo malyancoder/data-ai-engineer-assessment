@@ -1,4 +1,135 @@
 {
   "document": "doc_01.docx",
-  "extractions": []
+  "extractions": [
+    {
+      "value": "شرکت واسط مالی شهریور پنجم",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_01.docx",
+        "source_position": {
+          "start": 546,
+          "end": 572,
+          "national_id": null,
+          "relation": "issuer"
+        }
+      }
+    },
+    {
+      "value": "بانک تجارت",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_01.docx",
+        "source_position": {
+          "start": 866,
+          "end": 876,
+          "national_id": null,
+          "relation": "guarantor"
+        }
+      }
+    },
+    {
+      "value": "موسسه حسابرسی و خدمات مالی حافظ گام",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_01.docx",
+        "source_position": {
+          "start": 898,
+          "end": 933,
+          "national_id": null,
+          "relation": "auditor"
+        }
+      }
+    },
+    {
+      "value": "شرکت کارگزاری بانک تجارت",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_01.docx",
+        "source_position": {
+          "start": 1224,
+          "end": 1248,
+          "national_id": null,
+          "relation": "sales_agent"
+        }
+      }
+    },
+    {
+      "value": "شرکت سپرده‌گذاری مرکزی اوراق بهادار و تسویۀ وجوه",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_01.docx",
+        "source_position": {
+          "start": 1275,
+          "end": 1323,
+          "national_id": null,
+          "relation": "payment_agent"
+        }
+      }
+    },
+    {
+      "value": "شرکت تأمین سرمایه کاردان",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_01.docx",
+        "source_position": {
+          "start": 974,
+          "end": 998,
+          "national_id": null,
+          "relation": "underwriting_commitment"
+        }
+      }
+    },
+    {
+      "value": "صندوق سرمایه گذاری در اوراق بهادار با درآمد ثابت کاردان",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_01.docx",
+        "source_position": {
+          "start": 1012,
+          "end": 1067,
+          "national_id": null,
+          "relation": "underwriting_commitment"
+        }
+      }
+    },
+    {
+      "value": "شرکت تأمین سرمایه سپهر",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_01.docx",
+        "source_position": {
+          "start": 1070,
+          "end": 1092,
+          "national_id": null,
+          "relation": "underwriting_commitment"
+        }
+      }
+    },
+    {
+      "value": "شرکت تأمین سرمایه کاردان",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_01.docx",
+        "source_position": {
+          "start": 1138,
+          "end": 1162,
+          "national_id": null,
+          "relation": "market_maker"
+        }
+      }
+    },
+    {
+      "value": "شرکت تأمین سرمایه سپهر",
+      "type": "organisation",
+      "provenance": {
+        "source_document": "doc_01.docx",
+        "source_position": {
+          "start": 1177,
+          "end": 1199,
+          "national_id": null,
+          "relation": "market_maker"
+        }
+      }
+    }
+  ]
 }
